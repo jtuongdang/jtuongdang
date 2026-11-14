@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Đặng J Tường 👋</h1>
 <p align="center">
-  <em>Software Engineer & AI Enthusiast</em>
+  <em>Software Engineer | Java & .NET Developer | AI Enthusiast</em>
 </p>
 
 <p align="center">
@@ -9,16 +9,28 @@
 
 ### 💫 About Me
 
-- 🔭 Working on **.NET / C# Web Applications**, **AI Agents & Workflows**, and **Desktop Solutions**
-- 🌱 Exploring modern web frameworks, LLM integration, and system design
-- ⚡ Fun fact: Passionate about crafting clean code and automated tooling
+- 🔭 Currently focusing on **Java (Core Java, Spring Boot, Java Desktop)** and **.NET / C#** backend systems.
+- 🤖 Building and experimenting with **AI Agents & Workflows**, computer vision, and modern tooling.
+- 💬 Ask me about: **Java, Spring, C# / .NET, SQL Databases, and Software Architecture**.
+- ⚡ Passionate about writing clean, maintainable code and solving real-world problems.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
+#### ☕ Java & Backend Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,java,js,ts,react,html,css,tailwind,git,docker,postman" />
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,gradle,idea,cs,dotnet" />
+</p>
+
+#### 🌐 Web, AI & Scripting
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,react,html,css,tailwind" />
+</p>
+
+#### 🗄️ Databases, DevOps & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,postman,vscode" />
 </p>
 
 ---
