@@ -1,46 +1,28 @@
-<h1 align="center">Hi there, I'm Đặng J Tường 👋</h1>
 <p align="center">
-  <em>Software Engineer | Java & .NET Developer | AI Enthusiast</em>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=180&section=header&text=Dang%20J%20Tuong&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=180&section=header&text=Dang%20J%20Tuong&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" />
-</p>
-
-### 💫 About Me
-
-- 🔭 Currently focusing on **Java (Core Java, Spring Boot, Java Desktop)** and **.NET / C#** backend systems.
-- 🤖 Building and experimenting with **AI Agents & Workflows**, computer vision, and modern tooling.
-- 💬 Ask me about: **Java, Spring, C# / .NET, SQL Databases, and Software Architecture**.
-- ⚡ Passionate about writing clean, maintainable code and solving real-world problems.
+## Đặng J Tường
+**Software Engineer** specializing in **Java** and **.NET** backend systems, software architecture, and AI-assisted workflows.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 💻 Core Focus
 
-#### ☕ Java & Backend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,maven,gradle,idea,cs,dotnet" />
-</p>
-
-#### 🌐 Web, AI & Scripting
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,react,html,css,tailwind" />
-</p>
-
-#### 🗄️ Databases, DevOps & Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,postman,vscode" />
-</p>
+- **Backend Engineering:** Java (Spring Boot), C# (.NET), RESTful APIs, relational database design (PostgreSQL, MySQL).
+- **Architecture & Systems:** Clean Architecture, Desktop Enterprise Solutions, and system optimization.
+- **AI & Automation:** LLM workflows, autonomous agents, and developer tooling.
 
 ---
 
-### 📬 Connect with me
+### 🚀 Featured Projects
 
-<p align="left">
-  <a href="https://github.com/jtuongdang">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+- **[agentforge](https://github.com/jtuongdang/agentforge)** — Autonomous agent framework and workflow orchestration.
+- **[clinic_desktop](https://github.com/jtuongdang/clinic_desktop)** — Enterprise management desktop application built with Java.
+- **[web_manage_booking_tour_travel](https://github.com/jtuongdang/web_manage_booking_tour_travel)** — Comprehensive booking and management system in .NET / C#.
+- **[skills-dev](https://github.com/jtuongdang/skills-dev)** — Composable agent skills for real-world engineering.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=100&section=footer" width="100%" />
+---
+
+### 📬 Connect
+- GitHub: [@jtuongdang](https://github.com/jtuongdang)
