@@ -6,7 +6,7 @@
 
 <h2>Featured project</h2>
 
-<a href="https://github.com/jtuongdang/jiexiang-skybattle-3d"><img src="assets/skybattle-nexus.webp" width="100%" alt="Ravager Midnight in the SkyBattle Nexus lobby"></a>
+<a href="https://github.com/jtuongdang/jiexiang-skybattle-3d"><img src="assets/skybattle-nexus-v2.webp" width="100%" alt="Velyx Apex Chrome in the SkyBattle Nexus AAA lobby"></a>
 
 <h3>SkyBattle 3D</h3>
 <p>A 3D aerial combat game with offline modes and online battles across desktop and iPhone. A dedicated server runs matches, and a web admin manages rooms and publishes aircraft tuning.</p>
