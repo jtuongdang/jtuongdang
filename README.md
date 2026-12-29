@@ -1,8 +1,8 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.webp">
-    <img alt="Đặng J Tường — Backend Systems, Multiplayer & AI" src="assets/hero-light.webp" width="1200">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.webp">
+    <img alt="Đặng J Tường — Backend Systems, Multiplayer & AI" src="assets/banner-light.webp" width="1200">
   </picture>
 </p>
 
