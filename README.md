@@ -23,5 +23,5 @@
 </p>
 
 <p>
-  <a href="https://github.com/jtuongdang/web-giay-the-thao"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web-giay-the-thao-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-web-giay-the-thao-light.svg"><img alt="web-giay-the-thao" src="assets/card-web-giay-the-thao-light.svg" width="49%"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/jtuongdang/web_quan_ao_the_thao"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web_quan_ao_the_thao-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-web_quan_ao_the_thao-light.svg"><img alt="web_quan_ao_the_thao" src="assets/card-web_quan_ao_the_thao-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/jtuongdang/web_quan_ao_the_thao"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web_quan_ao_the_thao-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-web_quan_ao_the_thao-light.svg"><img alt="web_quan_ao_the_thao" src="assets/card-web_quan_ao_the_thao-light.svg" width="49%"></picture></a>
 </p>
