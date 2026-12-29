@@ -8,8 +8,10 @@
 - **[Sentinel](https://github.com/jtuongdang/agent-governance-gateway)**: A gateway between AI agents and the tools they want to use. It applies policy, holds larger refunds until a person approves them, and keeps a hash-chained log. Orders and payments are simulated.
 - **[AgentForge](https://github.com/jtuongdang/agentforge)**: Runs several coding agents on one repository, each in its own Git worktree. Every task has to pass the project's checks, and nothing is pushed without your approval.
 - **[Chest X-ray detection](https://github.com/jtuongdang/yolo-unet-cxr-segmentation)**: YOLO11 finds abnormal regions and U-Net++ outlines pneumothorax. 64.2% mAP@50 on VinDr-CXR and 84.4% Dice on SIIM-ACR. Research only, not a diagnostic device.
-- **[CarbonLedger VN](https://github.com/jtuongdang/carbon-ledger-vn)** helps facilities in Vietnam track Scope 1 and 2 emissions from fuel and electricity invoices. The desktop app works offline and exports draft reports to PDF, Word and Excel.
+- **[CarbonLedger VN](https://github.com/jtuongdang/carbon-ledger-vn)**: Helps facilities in Vietnam track Scope 1 and 2 emissions from fuel and electricity invoices. The desktop app works offline and exports draft reports to PDF, Word and Excel.
 - **[Clinic Desktop](https://github.com/jtuongdang/clinic_desktop)**: A clinic system with a Java Swing desktop app, web portals for patients and staff, an iOS app and an X-ray service.
 - **[VietTour](https://github.com/jtuongdang/web_manage_booking_tour_travel)**: Tour booking and operations on ASP.NET Core 10 and React. Seats are held for a limited time, and a departure can't be oversold.
 - **[ChessMaster Royal Edition](https://github.com/jtuongdang/jiexiangtech-royal-chess)**: Desktop chess in Java with four AI levels, game analysis and an invite-only online beta.
 - **[Sportswear Shop](https://github.com/jtuongdang/web_quan_ao_the_thao)**: An online sportswear store with an admin area, on ASP.NET MVC and SQL Server.
+
+Each repository has its own license. Please check its `LICENSE` file before reusing code.
