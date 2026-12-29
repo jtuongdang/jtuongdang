@@ -6,13 +6,22 @@
   </picture>
 </p>
 
-- **[SkyBattle 3D](https://github.com/jtuongdang/jiexiang-skybattle-3d)** — Server-authoritative 3D aerial combat on desktop & iOS · `Godot .NET` `C#` `ENet`
-- **[Agent Governance Gateway](https://github.com/jtuongdang/agent-governance-gateway)** — Policy, human approvals & audit ledger for AI agents · `.NET 8` `React`
-- **[AgentForge](https://github.com/jtuongdang/agentforge)** — Local multi-agent orchestrator across isolated Git worktrees · `Python` `FastAPI`
-- **[YOLO–U-Net CXR](https://github.com/jtuongdang/yolo-unet-cxr-segmentation)** — Chest X-ray detection, pleural segmentation & Web PACS · `PyTorch` `YOLOv11`
-- **[Clinic Desktop](https://github.com/jtuongdang/clinic_desktop)** — Desktop, web, iOS & AI chest X-ray clinic suite · `Java` `Spring Boot` `React`
-- **[Royal Chess](https://github.com/jtuongdang/jiexiangtech-royal-chess)** — Desktop chess with Stockfish engine & online play · `Java Swing` `DDD` `SQLite`
-- **[Clinic Management](https://github.com/jtuongdang/clinic_management)** — Enterprise EMR & VNPAY clinic system · `.NET 10` `CQRS` `React` `TypeScript`
-- **[Tour Booking](https://github.com/jtuongdang/web_manage_booking_tour_travel)** — Travel booking & tour operations with 6-role RBAC · `ASP.NET Core 10` `React`
-- **[Athletic Footwear](https://github.com/jtuongdang/web-giay-the-thao)** — Footwear e-commerce with cart, checkout & JWT · `ASP.NET Core 10 MVC`
-- **[Sportswear Shop](https://github.com/jtuongdang/web_quan_ao_the_thao)** — Sportswear store with checkout & inventory admin · `ASP.NET MVC` `C#` `SQL`
+<p>
+  <a href="https://github.com/jtuongdang/jiexiang-skybattle-3d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jiexiang-skybattle-3d-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-jiexiang-skybattle-3d-light.svg"><img alt="jiexiang-skybattle-3d" src="assets/card-jiexiang-skybattle-3d-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/jtuongdang/agent-governance-gateway"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agent-governance-gateway-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-agent-governance-gateway-light.svg"><img alt="agent-governance-gateway" src="assets/card-agent-governance-gateway-light.svg" width="49%"></picture></a>
+</p>
+
+<p>
+  <a href="https://github.com/jtuongdang/agentforge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agentforge-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-agentforge-light.svg"><img alt="agentforge" src="assets/card-agentforge-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/jtuongdang/yolo-unet-cxr-segmentation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-yolo-unet-cxr-segmentation-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-yolo-unet-cxr-segmentation-light.svg"><img alt="yolo-unet-cxr-segmentation" src="assets/card-yolo-unet-cxr-segmentation-light.svg" width="49%"></picture></a>
+</p>
+
+<p>
+  <a href="https://github.com/jtuongdang/clinic_desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-clinic_desktop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-clinic_desktop-light.svg"><img alt="clinic_desktop" src="assets/card-clinic_desktop-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/jtuongdang/jiexiangtech-royal-chess"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jiexiangtech-royal-chess-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-jiexiangtech-royal-chess-light.svg"><img alt="jiexiangtech-royal-chess" src="assets/card-jiexiangtech-royal-chess-light.svg" width="49%"></picture></a>
+</p>
+
+<p>
+  <a href="https://github.com/jtuongdang/clinic_management"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-clinic_management-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-clinic_management-light.svg"><img alt="clinic_management" src="assets/card-clinic_management-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/jtuongdang/web_manage_booking_tour_travel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web_manage_booking_tour_travel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-web_manage_booking_tour_travel-light.svg"><img alt="web_manage_booking_tour_travel" src="assets/card-web_manage_booking_tour_travel-light.svg" width="49%"></picture></a>
+</p>
+
+<p>
+  <a href="https://github.com/jtuongdang/web-giay-the-thao"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web-giay-the-thao-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-web-giay-the-thao-light.svg"><img alt="web-giay-the-thao" src="assets/card-web-giay-the-thao-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/jtuongdang/web_quan_ao_the_thao"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web_quan_ao_the_thao-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-web_quan_ao_the_thao-light.svg"><img alt="web_quan_ao_the_thao" src="assets/card-web_quan_ao_the_thao-light.svg" width="49%"></picture></a>
+</p>
