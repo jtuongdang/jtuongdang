@@ -1,7 +1,4 @@
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jtuongdang/jtuongdang/4f5c300efbc92b129d241ecda07e8b68b701e160/assets/profile/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/jtuongdang/jtuongdang/4f5c300efbc92b129d241ecda07e8b68b701e160/assets/profile/hero-light.svg" alt="Đặng J Tường. The server has the last word." width="100%">
-</picture></p>
+<p><img src="https://raw.githubusercontent.com/jtuongdang/jtuongdang/6aa976a77996843ec8da760a05953e82e94c789d/assets/profile/banner.webp" alt="J.Tuong. Backend systems, multiplayer games, applied AI." width="100%"></p>
 
 I build software that decides things for other people: whether a shot landed, whether a refund goes out, whether an agent's code leaves the machine. That decision belongs in one place that can be tested and audited. Most of the work below is about getting that place right.
 
@@ -9,7 +6,7 @@ I build software that decides things for other people: whether a shot landed, wh
 
 ### [SkyBattle 3D](https://github.com/jtuongdang/jiexiang-skybattle-3d)
 
-<p><a href="https://github.com/jtuongdang/jiexiang-skybattle-3d"><img src="https://raw.githubusercontent.com/jtuongdang/jtuongdang/4f5c300efbc92b129d241ecda07e8b68b701e160/assets/profile/skybattle.webp" alt="SkyBattle 3D: a blue jet flying low over an island coastline" width="100%"></a></p>
+<p><a href="https://github.com/jtuongdang/jiexiang-skybattle-3d"><img src="https://raw.githubusercontent.com/jtuongdang/jtuongdang/6aa976a77996843ec8da760a05953e82e94c789d/assets/profile/skybattle.webp" alt="SkyBattle 3D: a blue jet flying low over an island coastline" width="100%"></a></p>
 
 An online aerial combat game for macOS, Windows and iPhone, with 15 aircraft. Online matches run on a dedicated server, which works out the laser hits and damage and tells every player what happened. [Download the desktop playtest](https://github.com/jtuongdang/jiexiang-skybattle-3d/releases).
 
@@ -18,8 +15,8 @@ An online aerial combat game for macOS, Windows and iPhone, with 15 aircraft. On
 ### [Sentinel](https://github.com/jtuongdang/agent-governance-gateway)
 
 <p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jtuongdang/jtuongdang/4f5c300efbc92b129d241ecda07e8b68b701e160/assets/profile/sentinel-dark.svg">
-  <img src="https://raw.githubusercontent.com/jtuongdang/jtuongdang/4f5c300efbc92b129d241ecda07e8b68b701e160/assets/profile/sentinel-light.svg" alt="Refund totals above 500,000 VND need one approver, above 1,000,000 VND need two. Every path ends in a hash-chained log." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jtuongdang/jtuongdang/6aa976a77996843ec8da760a05953e82e94c789d/assets/profile/sentinel-dark.svg">
+  <img src="https://raw.githubusercontent.com/jtuongdang/jtuongdang/6aa976a77996843ec8da760a05953e82e94c789d/assets/profile/sentinel-light.svg" alt="Refund totals above 500,000 VND need one approver, above 1,000,000 VND need two. Every path ends in a hash-chained log." width="100%">
 </picture></p>
 
 A gateway between AI agents and the tools they want to use. It checks who is asking, applies policy, and holds larger refunds until a person signs off. If a response gets lost, a retry finds the receipt instead of paying twice. Orders and payments are simulated.
@@ -29,8 +26,8 @@ A gateway between AI agents and the tools they want to use. It checks who is ask
 ### [AgentForge](https://github.com/jtuongdang/agentforge)
 
 <p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jtuongdang/jtuongdang/4f5c300efbc92b129d241ecda07e8b68b701e160/assets/profile/agentforge-dark.svg">
-  <img src="https://raw.githubusercontent.com/jtuongdang/jtuongdang/4f5c300efbc92b129d241ecda07e8b68b701e160/assets/profile/agentforge-light.svg" alt="Each task runs in its own Git worktree and reaches its own draft PR only after you approve it. Your checkout stays untouched." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jtuongdang/jtuongdang/6aa976a77996843ec8da760a05953e82e94c789d/assets/profile/agentforge-dark.svg">
+  <img src="https://raw.githubusercontent.com/jtuongdang/jtuongdang/6aa976a77996843ec8da760a05953e82e94c789d/assets/profile/agentforge-light.svg" alt="Each task runs in its own Git worktree and reaches its own draft PR only after you approve it. Your checkout stays untouched." width="100%">
 </picture></p>
 
 Runs several coding agents on one repository without letting them step on each other. Every task gets its own worktree and has to pass the project's checks. Pushing needs your approval, and it has no way to merge or force-push.
@@ -40,8 +37,8 @@ Runs several coding agents on one repository without letting them step on each o
 ### [Chest X-ray detection and segmentation](https://github.com/jtuongdang/yolo-unet-cxr-segmentation)
 
 <p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jtuongdang/jtuongdang/4f5c300efbc92b129d241ecda07e8b68b701e160/assets/profile/cxr-dark.svg">
-  <img src="https://raw.githubusercontent.com/jtuongdang/jtuongdang/4f5c300efbc92b129d241ecda07e8b68b701e160/assets/profile/cxr-light.svg" alt="Two detectors at different scales propose overlapping boxes, and box fusion merges them into one finding." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jtuongdang/jtuongdang/6aa976a77996843ec8da760a05953e82e94c789d/assets/profile/cxr-dark.svg">
+  <img src="https://raw.githubusercontent.com/jtuongdang/jtuongdang/6aa976a77996843ec8da760a05953e82e94c789d/assets/profile/cxr-light.svg" alt="Two detectors at different scales propose overlapping boxes, and box fusion merges them into one finding." width="100%">
 </picture></p>
 
 Two YOLO11 detectors look at the same film at different scales and their boxes are fused into one answer; a U-Net++ outlines pneumothorax. It reaches 64.2% mAP@50 on VinDr-CXR and 84.4% Dice on 1,205 SIIM-ACR test images. This is research, not a diagnostic device.
