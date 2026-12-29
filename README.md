@@ -1,27 +1,14 @@
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.webp">
-    <img alt="Đặng J Tường — Backend Systems, Multiplayer & AI" src="assets/banner-light.webp" width="1200">
-  </picture>
-</p>
+# Hi, I'm J.Tuong 👋
 
-<p>
-  <a href="https://github.com/jtuongdang/jiexiang-skybattle-3d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jiexiang-skybattle-3d-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-jiexiang-skybattle-3d-light.svg"><img alt="jiexiang-skybattle-3d" src="assets/card-jiexiang-skybattle-3d-light.svg" width="49%"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/jtuongdang/agent-governance-gateway"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agent-governance-gateway-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-agent-governance-gateway-light.svg"><img alt="agent-governance-gateway" src="assets/card-agent-governance-gateway-light.svg" width="49%"></picture></a>
-</p>
+**I build backend systems, multiplayer games and applied AI.** Mostly C#, Java and Python, with React and TypeScript on the front end.
 
-<p>
-  <a href="https://github.com/jtuongdang/agentforge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agentforge-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-agentforge-light.svg"><img alt="agentforge" src="assets/card-agentforge-light.svg" width="49%"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/jtuongdang/yolo-unet-cxr-segmentation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-yolo-unet-cxr-segmentation-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-yolo-unet-cxr-segmentation-light.svg"><img alt="yolo-unet-cxr-segmentation" src="assets/card-yolo-unet-cxr-segmentation-light.svg" width="49%"></picture></a>
-</p>
+## What I've built
 
-<p>
-  <a href="https://github.com/jtuongdang/clinic_desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-clinic_desktop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-clinic_desktop-light.svg"><img alt="clinic_desktop" src="assets/card-clinic_desktop-light.svg" width="49%"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/jtuongdang/jiexiangtech-royal-chess"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jiexiangtech-royal-chess-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-jiexiangtech-royal-chess-light.svg"><img alt="jiexiangtech-royal-chess" src="assets/card-jiexiangtech-royal-chess-light.svg" width="49%"></picture></a>
-</p>
-
-<p>
-  <a href="https://github.com/jtuongdang/clinic-microservices"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-clinic-microservices-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-clinic-microservices-light.svg"><img alt="clinic-microservices" src="assets/card-clinic-microservices-light.svg" width="49%"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/jtuongdang/web_manage_booking_tour_travel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web_manage_booking_tour_travel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-web_manage_booking_tour_travel-light.svg"><img alt="web_manage_booking_tour_travel" src="assets/card-web_manage_booking_tour_travel-light.svg" width="49%"></picture></a>
-</p>
-
-<p>
-  <a href="https://github.com/jtuongdang/web_quan_ao_the_thao"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-web_quan_ao_the_thao-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-web_quan_ao_the_thao-light.svg"><img alt="web_quan_ao_the_thao" src="assets/card-web_quan_ao_the_thao-light.svg" width="49%"></picture></a>
-</p>
+- **[SkyBattle 3D](https://github.com/jtuongdang/jiexiang-skybattle-3d)**: An online aerial combat game for macOS, Windows and iPhone, with 15 aircraft. Matches run on a dedicated server that works out laser hits and damage. Built with Godot and C#. [Download the desktop playtest](https://github.com/jtuongdang/jiexiang-skybattle-3d/releases).
+- **[Sentinel](https://github.com/jtuongdang/agent-governance-gateway)**: A gateway between AI agents and the tools they want to use. It applies policy, holds larger refunds until a person approves them, and keeps a hash-chained log. Orders and payments are simulated.
+- **[AgentForge](https://github.com/jtuongdang/agentforge)**: Runs several coding agents on one repository, each in its own Git worktree. Every task has to pass the project's checks, and nothing is pushed without your approval.
+- **[Chest X-ray detection](https://github.com/jtuongdang/yolo-unet-cxr-segmentation)**: YOLO11 finds abnormal regions and U-Net++ outlines pneumothorax. 64.2% mAP@50 on VinDr-CXR and 84.4% Dice on SIIM-ACR. Research only, not a diagnostic device.
+- **[Clinic Desktop](https://github.com/jtuongdang/clinic_desktop)**: A clinic system with a Java Swing desktop app, web portals for patients and staff, an iOS app and an X-ray service.
+- **[VietTour](https://github.com/jtuongdang/web_manage_booking_tour_travel)**: Tour booking and operations on ASP.NET Core 10 and React. Seats are held for a limited time, and a departure can't be oversold.
+- **[ChessMaster Royal Edition](https://github.com/jtuongdang/jiexiangtech-royal-chess)**: Desktop chess in Java with four AI levels, game analysis and an invite-only online beta.
+- **[Sportswear Shop](https://github.com/jtuongdang/web_quan_ao_the_thao)**: An online sportswear store with an admin area, on ASP.NET MVC and SQL Server.
