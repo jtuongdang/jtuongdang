@@ -12,6 +12,5 @@
 - **[Clinic Desktop](https://github.com/jtuongdang/clinic_desktop)**: A clinic system with a Java Swing desktop app, web portals for patients and staff, an iOS app and an X-ray service.
 - **[VietTour](https://github.com/jtuongdang/web_manage_booking_tour_travel)**: Tour booking and operations on ASP.NET Core 10 and React. Seats are held for a limited time, and a departure can't be oversold.
 - **[ChessMaster Royal Edition](https://github.com/jtuongdang/jiexiangtech-royal-chess)**: Desktop chess in Java with four AI levels, game analysis and an invite-only online beta.
-- **[Sportswear Shop](https://github.com/jtuongdang/web_quan_ao_the_thao)**: An online sportswear store with an admin area, on ASP.NET MVC and SQL Server.
 
 Each repository has its own license. Please check its `LICENSE` file before reusing code.
