@@ -2,6 +2,8 @@
 
 **I build backend systems, multiplayer games and applied AI.** Mostly C#, Java and Python, with React and TypeScript on the front end.
 
+[Visit my portfolio](https://jtuongdang.github.io/)
+
 ## What I've built
 
 - **[SkyBattle 3D](https://github.com/jtuongdang/jiexiang-skybattle-3d)**: An online aerial combat game for macOS, Windows and iPhone, with 15 aircraft. Matches run on a dedicated server that works out laser hits and damage. Built with Godot and C#. [Download the desktop playtest](https://github.com/jtuongdang/jiexiang-skybattle-3d/releases).
