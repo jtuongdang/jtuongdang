@@ -32,7 +32,6 @@ npx codebase-to-diagram check . --svg findings.svg
 
 - The internal test build of **[FieldService VN](https://github.com/jtuongdang/field-service-VN)** lets HVAC technicians in Vietnam record work and collect signatures offline, then sync when they reconnect. [Watch the demo with synthetic data](https://github.com/jtuongdang/field-service-VN#demo).
 - **[CarbonLedger VN](https://github.com/jtuongdang/carbon-ledger-vn)** helps facilities in Vietnam track Scope 1 and 2 emissions from fuel and electricity invoices. The offline desktop app exports draft reports to PDF, Word and Excel.
-- **[VietTour](https://github.com/jtuongdang/web_manage_booking_tour_travel)** manages tour bookings with timed seat holds to prevent overselling. Built with ASP.NET Core 10 and React.
 - **[Clinic Desktop](https://github.com/jtuongdang/clinic_desktop)** connects a Java Swing desktop app with patient and staff portals, an iOS app and an X-ray service.
 
 ## Games
